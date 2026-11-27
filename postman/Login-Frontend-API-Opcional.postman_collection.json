@@ -1,0 +1,50 @@
+{
+  "info": {
+    "_postman_id": "2c9d5b41-8e70-4a6b-b3f2-9d1e4c7a5f30",
+    "name": "Login (front-end) - contratos de API opcional",
+    "description": "Este proyecto es 100% front-end: el envío está simulado (900 ms) y NO necesita backend ni Postman para funcionar. Estas peticiones documentan los contratos que main.js usa cuando se añade el atributo data-endpoint / endpoint a un formulario. Son ejemplos para el instructor; requieren un backend propio en {{baseUrl}}.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Login (POST /api/login)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"username\": \"usuario_demo\",\n  \"password\": \"Password123\"\n}", "options": { "raw": { "language": "json" } } },
+        "url": "{{baseUrl}}/api/login",
+        "description": "Equivale a index.html con data-endpoint=\"/api/login\". Contraseña de ejemplo; no usar credenciales reales."
+      }
+    },
+    {
+      "name": "2. Registro (POST /api/register)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"username\": \"usuario_demo\",\n  \"email\": \"demo@example.com\",\n  \"password\": \"Password123\",\n  \"phone\": \"3001234567\"\n}", "options": { "raw": { "language": "json" } } },
+        "url": "{{baseUrl}}/api/register"
+      }
+    },
+    {
+      "name": "3. Solicitar recuperación (POST /api/forgot-password)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"email\": \"demo@example.com\"\n}", "options": { "raw": { "language": "json" } } },
+        "url": "{{baseUrl}}/api/forgot-password"
+      }
+    },
+    {
+      "name": "4. Restablecer contraseña (POST /api/reset-password)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"token\": \"codigo-de-recuperacion\",\n  \"password\": \"NuevaPassword123\"\n}", "options": { "raw": { "language": "json" } } },
+        "url": "{{baseUrl}}/api/reset-password"
+      }
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000", "type": "string" }
+  ]
+}
