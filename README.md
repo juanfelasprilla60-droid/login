@@ -2,6 +2,13 @@
 
 Autor: Diego Casallas · SENA · Octubre de 2026
 
+## Documentación
+
+| Archivo | Contenido |
+|---|---|
+| `API.md` | Contrato HTTP opcional, campos, validaciones, CORS y pruebas con Postman |
+| `VERIFICACION.md` | Evidencia de páginas y assets, sintaxis y checklist de la rúbrica |
+
 ## Estructura
 
 ```
