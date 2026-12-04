@@ -9,6 +9,32 @@ Autor: Diego Casallas · SENA · Octubre de 2026
 | `API.md` | Contrato HTTP opcional, campos, validaciones, CORS y pruebas con Postman |
 | `VERIFICACION.md` | Evidencia de páginas y assets, sintaxis y checklist de la rúbrica |
 
+## 🚀 Revisión rápida para el instructor
+
+**No requiere instalar nada.** Copia la carpeta `login` dentro de `C:\xampp\htdocs\`
+y abre [http://localhost/login/](http://localhost/login/), o abre `index.html`
+directamente en el navegador.
+
+| Recurso | Enlace |
+|---|---|
+| Contrato de API | [API.md](API.md) |
+| Evidencia de verificación | [VERIFICACION.md](VERIFICACION.md) |
+| Guía del instructor | [GUIA-INSTRUCTOR.md](GUIA-INSTRUCTOR.md) |
+| Colección Postman (4 peticiones) | [postman/Login-Frontend-API-Opcional.postman_collection.json](postman/Login-Frontend-API-Opcional.postman_collection.json) |
+
+**Importar en Postman:** `Import → Link` y pega esta URL:
+
+```text
+https://raw.githubusercontent.com/juanfelasprilla60-droid/login/main/postman/Login-Frontend-API-Opcional.postman_collection.json
+```
+
+> Este repositorio es solo front-end: no hay servidor que arrancar. Las 4 peticiones
+> documentan el contrato que consumiría un backend; el envío real se activa añadiendo
+> `data-endpoint` a un formulario (ver más abajo).
+
+**Recorrido sugerido:** inicio de sesión → registro → recuperación → restablecimiento.
+Prueba el botón **Cancelar** para ver el `AbortController` en acción.
+
 ## Estructura
 
 ```
